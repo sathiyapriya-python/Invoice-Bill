@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style1.css">
+</head>
+<body>
+   <div class="invoice-box" id="invoice">
+    <div class="header">
+      <h1>Your Company Name</h1>
+      <p>123 Street Address, City, State, Zip</p>
+      <p>Phone Number, Email</p>
+    </div>
+
+    <div class="invoice-title">INVOICE</div>
+
+    <div class="section">
+      <div>
+        <h3>Bill To</h3>
+        <p id="billName"></p>
+        <p id="billAddress"></p>
+        <p id="billPhone"></p>
+        <p id="billEmail"></p>
+      </div>
+      <div>
+        <h3>Invoice Info</h3>
+        <p><strong>Date:</strong> <span id="invoiceDate"></span></p>
+        <p><strong>Due Date:</strong> <span id="dueDate"></span></p>
+        <p><strong>Payment:</strong> <span id="paymentMethod"></span></p>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Description</th>
+          <th>Qty</th>
+          <th>Unit Price</th>
+          <th>GST %</th>
+          <th>Total</th>
+        </tr>
+      </thead>
+      <tbody id="productRows"></tbody>
+    </table>
+
+    <div class="totals">
+      <div><span>Subtotal:</span> <span id="subtotal"></span></div>
+      <div><span>GST:</span> <span id="gst"></span></div>
+      <div class="balance">Balance Due: <span id="grandTotal"></span></div>
+    </div>
+  </div>
+
+  <button class="download-btn" onclick="downloadPDF()">Download PDF</button>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="js/script1.js"></script>
+</body>
+</html>
